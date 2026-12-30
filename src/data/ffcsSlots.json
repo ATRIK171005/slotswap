@@ -1,0 +1,1009 @@
+{
+  "A1": [
+    {
+      "day": "MON",
+      "start": 480,
+      "end": 530,
+      "category": "theory",
+      "batch": "morning"
+    },
+    {
+      "day": "WED",
+      "start": 540,
+      "end": 590,
+      "category": "theory",
+      "batch": "morning"
+    }
+  ],
+  "F1": [
+    {
+      "day": "MON",
+      "start": 540,
+      "end": 590,
+      "category": "theory",
+      "batch": "morning"
+    },
+    {
+      "day": "WED",
+      "start": 600,
+      "end": 650,
+      "category": "theory",
+      "batch": "morning"
+    }
+  ],
+  "D1": [
+    {
+      "day": "MON",
+      "start": 600,
+      "end": 650,
+      "category": "theory",
+      "batch": "morning"
+    },
+    {
+      "day": "THU",
+      "start": 480,
+      "end": 530,
+      "category": "theory",
+      "batch": "morning"
+    }
+  ],
+  "TB1": [
+    {
+      "day": "MON",
+      "start": 660,
+      "end": 710,
+      "category": "tutorial",
+      "batch": "morning"
+    }
+  ],
+  "TG1": [
+    {
+      "day": "MON",
+      "start": 720,
+      "end": 770,
+      "category": "tutorial",
+      "batch": "morning"
+    }
+  ],
+  "B1": [
+    {
+      "day": "TUE",
+      "start": 480,
+      "end": 530,
+      "category": "theory",
+      "batch": "morning"
+    },
+    {
+      "day": "THU",
+      "start": 540,
+      "end": 590,
+      "category": "theory",
+      "batch": "morning"
+    }
+  ],
+  "G1": [
+    {
+      "day": "TUE",
+      "start": 540,
+      "end": 590,
+      "category": "theory",
+      "batch": "morning"
+    },
+    {
+      "day": "THU",
+      "start": 600,
+      "end": 650,
+      "category": "theory",
+      "batch": "morning"
+    }
+  ],
+  "E1": [
+    {
+      "day": "TUE",
+      "start": 600,
+      "end": 650,
+      "category": "theory",
+      "batch": "morning"
+    },
+    {
+      "day": "FRI",
+      "start": 480,
+      "end": 530,
+      "category": "theory",
+      "batch": "morning"
+    }
+  ],
+  "TC1": [
+    {
+      "day": "TUE",
+      "start": 660,
+      "end": 710,
+      "category": "tutorial",
+      "batch": "morning"
+    }
+  ],
+  "TAA1": [
+    {
+      "day": "TUE",
+      "start": 720,
+      "end": 770,
+      "category": "tutorial",
+      "batch": "morning"
+    }
+  ],
+  "C1": [
+    {
+      "day": "WED",
+      "start": 480,
+      "end": 530,
+      "category": "theory",
+      "batch": "morning"
+    },
+    {
+      "day": "FRI",
+      "start": 540,
+      "end": 590,
+      "category": "theory",
+      "batch": "morning"
+    }
+  ],
+  "V1": [
+    {
+      "day": "WED",
+      "start": 660,
+      "end": 710,
+      "category": "special",
+      "batch": "morning"
+    }
+  ],
+  "V2": [
+    {
+      "day": "WED",
+      "start": 720,
+      "end": 770,
+      "category": "special",
+      "batch": "morning"
+    }
+  ],
+  "TE1": [
+    {
+      "day": "THU",
+      "start": 660,
+      "end": 710,
+      "category": "tutorial",
+      "batch": "morning"
+    }
+  ],
+  "TCC1": [
+    {
+      "day": "THU",
+      "start": 720,
+      "end": 770,
+      "category": "tutorial",
+      "batch": "morning"
+    }
+  ],
+  "TA1": [
+    {
+      "day": "FRI",
+      "start": 600,
+      "end": 650,
+      "category": "tutorial",
+      "batch": "morning"
+    }
+  ],
+  "TF1": [
+    {
+      "day": "FRI",
+      "start": 660,
+      "end": 710,
+      "category": "tutorial",
+      "batch": "morning"
+    }
+  ],
+  "TD1": [
+    {
+      "day": "FRI",
+      "start": 720,
+      "end": 770,
+      "category": "tutorial",
+      "batch": "morning"
+    }
+  ],
+  "A2": [
+    {
+      "day": "MON",
+      "start": 840,
+      "end": 890,
+      "category": "theory",
+      "batch": "evening"
+    },
+    {
+      "day": "WED",
+      "start": 900,
+      "end": 950,
+      "category": "theory",
+      "batch": "evening"
+    }
+  ],
+  "F2": [
+    {
+      "day": "MON",
+      "start": 900,
+      "end": 950,
+      "category": "theory",
+      "batch": "evening"
+    },
+    {
+      "day": "WED",
+      "start": 960,
+      "end": 1010,
+      "category": "theory",
+      "batch": "evening"
+    }
+  ],
+  "D2": [
+    {
+      "day": "MON",
+      "start": 960,
+      "end": 1010,
+      "category": "theory",
+      "batch": "evening"
+    },
+    {
+      "day": "THU",
+      "start": 840,
+      "end": 890,
+      "category": "theory",
+      "batch": "evening"
+    }
+  ],
+  "TB2": [
+    {
+      "day": "MON",
+      "start": 1020,
+      "end": 1070,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "TG2": [
+    {
+      "day": "MON",
+      "start": 1080,
+      "end": 1130,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "V3": [
+    {
+      "day": "MON",
+      "start": 1140,
+      "end": 1190,
+      "category": "special",
+      "batch": "evening"
+    }
+  ],
+  "B2": [
+    {
+      "day": "TUE",
+      "start": 840,
+      "end": 890,
+      "category": "theory",
+      "batch": "evening"
+    },
+    {
+      "day": "THU",
+      "start": 900,
+      "end": 950,
+      "category": "theory",
+      "batch": "evening"
+    }
+  ],
+  "G2": [
+    {
+      "day": "TUE",
+      "start": 900,
+      "end": 950,
+      "category": "theory",
+      "batch": "evening"
+    },
+    {
+      "day": "THU",
+      "start": 960,
+      "end": 1010,
+      "category": "theory",
+      "batch": "evening"
+    }
+  ],
+  "E2": [
+    {
+      "day": "TUE",
+      "start": 960,
+      "end": 1010,
+      "category": "theory",
+      "batch": "evening"
+    },
+    {
+      "day": "FRI",
+      "start": 840,
+      "end": 890,
+      "category": "theory",
+      "batch": "evening"
+    }
+  ],
+  "TC2": [
+    {
+      "day": "TUE",
+      "start": 1020,
+      "end": 1070,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "TAA2": [
+    {
+      "day": "TUE",
+      "start": 1080,
+      "end": 1130,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "V4": [
+    {
+      "day": "TUE",
+      "start": 1140,
+      "end": 1190,
+      "category": "special",
+      "batch": "evening"
+    }
+  ],
+  "C2": [
+    {
+      "day": "WED",
+      "start": 840,
+      "end": 890,
+      "category": "theory",
+      "batch": "evening"
+    },
+    {
+      "day": "FRI",
+      "start": 900,
+      "end": 950,
+      "category": "theory",
+      "batch": "evening"
+    }
+  ],
+  "TD2": [
+    {
+      "day": "WED",
+      "start": 1020,
+      "end": 1070,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "TBB2": [
+    {
+      "day": "WED",
+      "start": 1080,
+      "end": 1130,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "V5": [
+    {
+      "day": "WED",
+      "start": 1140,
+      "end": 1190,
+      "category": "special",
+      "batch": "evening"
+    }
+  ],
+  "TE2": [
+    {
+      "day": "THU",
+      "start": 1020,
+      "end": 1070,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "TCC2": [
+    {
+      "day": "THU",
+      "start": 1080,
+      "end": 1130,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "V6": [
+    {
+      "day": "THU",
+      "start": 1140,
+      "end": 1190,
+      "category": "special",
+      "batch": "evening"
+    }
+  ],
+  "TA2": [
+    {
+      "day": "FRI",
+      "start": 960,
+      "end": 1010,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "TF2": [
+    {
+      "day": "FRI",
+      "start": 1020,
+      "end": 1070,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "TDD2": [
+    {
+      "day": "FRI",
+      "start": 1080,
+      "end": 1130,
+      "category": "tutorial",
+      "batch": "evening"
+    }
+  ],
+  "V7": [
+    {
+      "day": "FRI",
+      "start": 1140,
+      "end": 1190,
+      "category": "special",
+      "batch": "evening"
+    }
+  ],
+  "L1": [
+    {
+      "day": "MON",
+      "start": 480,
+      "end": 530,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L2": [
+    {
+      "day": "MON",
+      "start": 530,
+      "end": 580,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L3": [
+    {
+      "day": "MON",
+      "start": 590,
+      "end": 640,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L4": [
+    {
+      "day": "MON",
+      "start": 640,
+      "end": 690,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L5": [
+    {
+      "day": "MON",
+      "start": 700,
+      "end": 750,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L6": [
+    {
+      "day": "MON",
+      "start": 750,
+      "end": 800,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L7": [
+    {
+      "day": "TUE",
+      "start": 480,
+      "end": 530,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L8": [
+    {
+      "day": "TUE",
+      "start": 530,
+      "end": 580,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L9": [
+    {
+      "day": "TUE",
+      "start": 590,
+      "end": 640,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L10": [
+    {
+      "day": "TUE",
+      "start": 640,
+      "end": 690,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L11": [
+    {
+      "day": "TUE",
+      "start": 700,
+      "end": 750,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L12": [
+    {
+      "day": "TUE",
+      "start": 750,
+      "end": 800,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L13": [
+    {
+      "day": "WED",
+      "start": 480,
+      "end": 530,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L14": [
+    {
+      "day": "WED",
+      "start": 530,
+      "end": 580,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L15": [
+    {
+      "day": "WED",
+      "start": 590,
+      "end": 640,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L16": [
+    {
+      "day": "WED",
+      "start": 640,
+      "end": 690,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L17": [
+    {
+      "day": "WED",
+      "start": 700,
+      "end": 750,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L18": [
+    {
+      "day": "WED",
+      "start": 750,
+      "end": 800,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L19": [
+    {
+      "day": "THU",
+      "start": 480,
+      "end": 530,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L20": [
+    {
+      "day": "THU",
+      "start": 530,
+      "end": 580,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L21": [
+    {
+      "day": "THU",
+      "start": 590,
+      "end": 640,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L22": [
+    {
+      "day": "THU",
+      "start": 640,
+      "end": 690,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L23": [
+    {
+      "day": "THU",
+      "start": 700,
+      "end": 750,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L24": [
+    {
+      "day": "THU",
+      "start": 750,
+      "end": 800,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L25": [
+    {
+      "day": "FRI",
+      "start": 480,
+      "end": 530,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L26": [
+    {
+      "day": "FRI",
+      "start": 530,
+      "end": 580,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L27": [
+    {
+      "day": "FRI",
+      "start": 590,
+      "end": 640,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L28": [
+    {
+      "day": "FRI",
+      "start": 640,
+      "end": 690,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L29": [
+    {
+      "day": "FRI",
+      "start": 700,
+      "end": 750,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L30": [
+    {
+      "day": "FRI",
+      "start": 750,
+      "end": 800,
+      "category": "lab",
+      "batch": "morning"
+    }
+  ],
+  "L31": [
+    {
+      "day": "MON",
+      "start": 840,
+      "end": 890,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L32": [
+    {
+      "day": "MON",
+      "start": 890,
+      "end": 940,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L33": [
+    {
+      "day": "MON",
+      "start": 950,
+      "end": 1000,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L34": [
+    {
+      "day": "MON",
+      "start": 1000,
+      "end": 1050,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L35": [
+    {
+      "day": "MON",
+      "start": 1060,
+      "end": 1110,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L36": [
+    {
+      "day": "MON",
+      "start": 1110,
+      "end": 1160,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L37": [
+    {
+      "day": "TUE",
+      "start": 840,
+      "end": 890,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L38": [
+    {
+      "day": "TUE",
+      "start": 890,
+      "end": 940,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L39": [
+    {
+      "day": "TUE",
+      "start": 950,
+      "end": 1000,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L40": [
+    {
+      "day": "TUE",
+      "start": 1000,
+      "end": 1050,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L41": [
+    {
+      "day": "TUE",
+      "start": 1060,
+      "end": 1110,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L42": [
+    {
+      "day": "TUE",
+      "start": 1110,
+      "end": 1160,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L43": [
+    {
+      "day": "WED",
+      "start": 840,
+      "end": 890,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L44": [
+    {
+      "day": "WED",
+      "start": 890,
+      "end": 940,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L45": [
+    {
+      "day": "WED",
+      "start": 950,
+      "end": 1000,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L46": [
+    {
+      "day": "WED",
+      "start": 1000,
+      "end": 1050,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L47": [
+    {
+      "day": "WED",
+      "start": 1060,
+      "end": 1110,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L48": [
+    {
+      "day": "WED",
+      "start": 1110,
+      "end": 1160,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L49": [
+    {
+      "day": "THU",
+      "start": 840,
+      "end": 890,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L50": [
+    {
+      "day": "THU",
+      "start": 890,
+      "end": 940,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L51": [
+    {
+      "day": "THU",
+      "start": 950,
+      "end": 1000,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L52": [
+    {
+      "day": "THU",
+      "start": 1000,
+      "end": 1050,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L53": [
+    {
+      "day": "THU",
+      "start": 1060,
+      "end": 1110,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L54": [
+    {
+      "day": "THU",
+      "start": 1110,
+      "end": 1160,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L55": [
+    {
+      "day": "FRI",
+      "start": 840,
+      "end": 890,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L56": [
+    {
+      "day": "FRI",
+      "start": 890,
+      "end": 940,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L57": [
+    {
+      "day": "FRI",
+      "start": 950,
+      "end": 1000,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L58": [
+    {
+      "day": "FRI",
+      "start": 1000,
+      "end": 1050,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L59": [
+    {
+      "day": "FRI",
+      "start": 1060,
+      "end": 1110,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ],
+  "L60": [
+    {
+      "day": "FRI",
+      "start": 1110,
+      "end": 1160,
+      "category": "lab",
+      "batch": "evening"
+    }
+  ]
+}

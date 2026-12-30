@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "SlotSwap Companion Bridge",
+  "version": "1.0.0",
+  "description": "Passive, user-initiated seat-count reader that forwards delta updates from an open registration tab into SlotSwap.",
+  "permissions": ["storage", "notifications", "activeTab", "scripting", "tabs"],
+  "optional_host_permissions": ["https://*/*", "http://localhost/*", "http://127.0.0.1/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SlotSwap Bridge"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*", "https://slotswap.local/*"],
+      "js": ["bridge-relay.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
